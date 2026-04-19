@@ -1,4 +1,4 @@
-# 🛡️ FraudShield — AI-Powered Fraud Detection Dashboard
+#  FraudShield — AI-Powered Fraud Detection Dashboard
 
 A full-stack fraud detection system featuring a **FastAPI backend** with **Google Gemini AI deep-dive analysis** and an interactive **Streamlit dashboard** for real-time operational monitoring.
 
@@ -38,7 +38,7 @@ FraudShield/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 > **Prerequisite:** Python 3.11+ installed and on your PATH.
 > Verify with `python --version` (Windows) or `python3 --version` (Mac/Linux).
@@ -118,7 +118,7 @@ Invoke-RestMethod -Method POST -Uri http://localhost:8000/synthesis/generate
 curl -X POST http://localhost:8000/synthesis/generate
 ```
 
-Or simply click **"🔄 Synthesize New Data"** in the dashboard sidebar after launching it.
+Or simply click **" Synthesize New Data"** in the dashboard sidebar after launching it.
 
 ### 6. Launch the Dashboard
 
@@ -145,7 +145,7 @@ Open your browser to **http://localhost:8501**
 
 ---
 
-## 🤖 Gemini Deep-Dive (3-Tier Failover)
+##  Gemini Deep-Dive (3-Tier Failover)
 
 The AI analysis engine follows a resilient failover chain:
 
@@ -157,7 +157,7 @@ Each tier activates automatically if the previous one fails or times out.
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 **Windows / Mac / Linux:**
 ```bash
@@ -170,7 +170,7 @@ python -m pytest tests/ -v
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 | Variable | Default | Description |
 |----------|---------|-------------|
@@ -182,11 +182,11 @@ python -m pytest tests/ -v
 
 ---
 
-## 📊 Test Coverage Summary
+##  Test Coverage Summary
 
 | Unit | Tests | Coverage |
 |------|-------|----------|
 | Core Engine | 7 | 98.9% |
 | FastAPI Backend | 37 | 97.1% |
 | Dashboard | 17 | 91.5% |
-| **Total** | **61** | **≥90% ✅** |
+| **Total** | **61** | **≥90% ** |
